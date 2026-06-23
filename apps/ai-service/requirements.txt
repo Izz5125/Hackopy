@@ -1,0 +1,15 @@
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# DB
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+# ML
+numpy
+pandas
+scikit-learn
+prophet
